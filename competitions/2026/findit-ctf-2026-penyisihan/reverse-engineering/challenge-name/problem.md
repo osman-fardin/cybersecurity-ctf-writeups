@@ -1,6 +1,6 @@
 # Challenge Name
 
-Category: Rev
+Category: Reverse Engineering
 Points:
 Status: Unsolved
 

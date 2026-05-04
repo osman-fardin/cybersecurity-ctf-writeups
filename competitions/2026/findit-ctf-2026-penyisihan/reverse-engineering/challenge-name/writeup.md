@@ -1,6 +1,6 @@
 # Challenge Name
 
-Category: Pwn
+Category: Reverse Engineering
 Points:
 Status: Solved / Unsolved
 

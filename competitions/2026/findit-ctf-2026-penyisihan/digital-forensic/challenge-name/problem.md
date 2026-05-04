@@ -1,6 +1,6 @@
 # Challenge Name
 
-Category: Web
+Category: Digital Forensic
 Points:
 Status: Unsolved
 

@@ -1,6 +1,6 @@
 # Challenge Name
 
-Category: Rev
+Category: Digital Forensic
 Points:
 Status: Solved / Unsolved
 
