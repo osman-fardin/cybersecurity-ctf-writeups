@@ -1,0 +1,4 @@
+# Add Python packages here if needed, for example:
+# requests
+# pwntools
+# pycryptodome
