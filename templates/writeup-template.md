@@ -1,87 +1,48 @@
-# Challenge / Machine Name
+# Challenge Name
 
 Platform:
+Event:
+Year:
 Category:
 Difficulty:
+Points:
 Date Completed:
 Status: Completed / In Progress
 
 ## Summary
 
-Short explanation of what this challenge is about and what was learned.
+Short explanation of the challenge and the main solution idea.
 
 ## Scope
 
-Target:
-IP / URL:
-Rules:
-Environment:
+## Challenge
 
-> Do not include real-world targets, private IPs from unauthorized labs, credentials, VPN files, or active flags if the platform forbids it.
+Brief challenge description. Keep it short if the event rules do not allow reposting the full prompt.
 
-## Reconnaissance
+## Approach
 
-### Commands Used
+Explain the reasoning process.
 
-```bash
-nmap -sC -sV -oN scans/nmap-initial.txt <target>
-```
+## Solution
 
-### Findings
-
-- Open ports:
-- Services:
-- Interesting endpoints:
-- Technologies:
-
-## Enumeration
-
-Explain what was checked and why.
+Commands, scripts, or steps used to solve the challenge.
 
 ```bash
-gobuster dir -u http://<target> -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+python3 solve.py
 ```
 
-## Vulnerability Analysis
+## Flag
 
-- Vulnerability type:
-- Affected service:
-- Evidence:
-- Impact:
-
-## Exploitation
-
-Explain the exploitation steps clearly.
-
-Avoid publishing destructive payloads against real services.
-
-```bash
-example command here
-```
-
-## Privilege Escalation
-
-- Initial user:
-- Misconfiguration:
-- Exploit path:
-- Final access:
-
-## Proof
-
-Use safe proof.
+Publish only if allowed after the event ends.
 
 ```text
-user.txt: [REDACTED]
-root.txt: [REDACTED]
+[REDACTED]
 ```
 
 ## Lessons Learned
 
-- What I learned:
-- Tools practiced:
-- Concepts reinforced:
-- Mistakes made:
+- 
 
 ## References
 
-- https://example.com
+- 

@@ -1,39 +1,26 @@
-# Cybersecurity CTF Writeups
+# CTF Writeups
 
-This repository contains my cybersecurity learning notes, CTF writeups, cheatsheets, scripts, and references from authorized lab platforms.
+Writeups and notes from CTF platforms, cybersecurity labs, and competitions.
 
-## Platforms
-
-- TryHackMe
-- Hack The Box
-- PicoCTF
-- PortSwigger Web Security Academy
-- OverTheWire
-
-## Repository Structure
+## Structure
 
 ```text
-platforms/    Writeups grouped by CTF platform
-notes/        Topic-based learning notes
-cheatsheets/  Command and tool references
-templates/    Reusable writeup and notes templates
-assets/       Public-safe images and diagrams
+platforms/      Practice platforms such as PicoCTF, TryHackMe, Hack The Box
+competitions/   Competition writeups grouped by year and event
+templates/      Reusable writeup template
 ```
 
-## Goals
+## Current Focus
 
-- Document cybersecurity learning progress
-- Practice clear technical writing
-- Build ethical and reproducible CTF writeups
-- Organize notes by platform and topic
-- Create a professional security learning portfolio
+- CTF fundamentals
+- Web exploitation
+- Cryptography
+- Forensics
+- Reverse engineering
+- OSINT
 
 ## Ethics
 
-All content is for educational use in authorized environments only.
+All content is for legal, educational, and authorized environments only.
 
-I do not publish credentials, private keys, active flags, VPN files, private target information, or destructive payloads.
-
-## Disclaimer
-
-See [DISCLAIMER.md](DISCLAIMER.md).
+Active flags, credentials, private keys, VPN files, and private target information are not published here.
