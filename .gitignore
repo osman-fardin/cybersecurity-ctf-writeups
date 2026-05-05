@@ -46,6 +46,13 @@ wordlists/
 *.7z
 *.rar
 
+# Local challenge artifacts
+**/files/*
+!**/files/.gitkeep
+*.dmp
+*.DMP
+*.exe
+
 # Python
 __pycache__/
 *.pyc

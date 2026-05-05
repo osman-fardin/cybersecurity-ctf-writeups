@@ -15,56 +15,56 @@ Writeups and notes for the FindIT CTF 2026 qualification round.
 
 ### OSINT
 
-| Challenge | Points |
-| --- | ---: |
-| Memory | 50 |
-| Planespotter | 50 |
-| pytho | 58 |
-| Run(a)way! | 100 |
-| short break | 191 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| Memory | 50 | Not started |
+| Planespotter | 50 | Not started |
+| pytho | 58 | Not started |
+| Run(a)way! | 100 | Not started |
+| short break | 191 | Not started |
 
 ### Cryptography
 
-| Challenge | Points |
-| --- | ---: |
-| I Forgor | 50 |
-| The Eepy Koala | 100 |
-| Failure | 257 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| I Forgor | 50 | Not started |
+| The Eepy Koala | 100 | Not started |
+| Failure | 257 | Not started |
 
 ### Digital Forensic
 
-| Challenge | Points |
-| --- | ---: |
-| I wanna go home | 50 |
-| debris | 100 |
-| weird stealer | 238 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| I wanna go home | 50 | Not started |
+| debris | 100 | Not started |
+| weird stealer | 238 | Solved |
 
 ### Miscellaneous
 
-| Challenge | Points |
-| --- | ---: |
-| (?) The Phantom - Diamond | 50 |
-| message from mom | 50 |
-| The Konoha Heist | 50 |
-| Did You Find IT? | 50 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| (?) The Phantom - Diamond | 50 | Not started |
+| message from mom | 50 | Not started |
+| The Konoha Heist | 50 | Not started |
+| Did You Find IT? | 50 | Not started |
 
 ### Web Exploitation
 
-| Challenge | Points |
-| --- | ---: |
-| cookieMonster | 68 |
-| Denacia Shield | 100 |
-| my imaginary dream | 300 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| cookieMonster | 68 | Not started |
+| Denacia Shield | 100 | Not started |
+| my imaginary dream | 300 | Not started |
 
 ### Reverse Engineering
 
-| Challenge | Points |
-| --- | ---: |
-| (!) The Phantom - Locked Drive | 100 |
-| unoriginal | 271 |
+| Challenge | Points | Status |
+| --- | ---: | --- |
+| (!) The Phantom - Locked Drive | 100 | Not started |
+| unoriginal | 271 | In progress |
 
 ## Notes
 
 - This folder is for the completed qualification round.
 - Redact flags if required.
-- Do not commit credentials, private infrastructure details, or sensitive files.
+- Do not commit credentials, private infrastructure details, challenge binaries, or memory dumps.

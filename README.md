@@ -1,26 +1,25 @@
 # CTF Writeups
 
-Writeups and notes from CTF platforms, cybersecurity labs, and competitions.
+Structured CTF notes, solve scripts, and post-event writeups.
 
 ## Structure
 
 ```text
-platforms/      Practice platforms such as PicoCTF, TryHackMe, Hack The Box
-competitions/   Competition writeups grouped by year and event
-templates/      Reusable writeup template
+competitions/   Event writeups grouped by year
+platforms/      Practice platform notes
+templates/      Reusable writeup format
 ```
 
-## Current Focus
+## Focus Areas
 
-- CTF fundamentals
 - Web exploitation
 - Cryptography
 - Forensics
 - Reverse engineering
 - OSINT
 
-## Ethics
+## Repository Rules
 
-All content is for legal, educational, and authorized environments only.
-
-Active flags, credentials, private keys, VPN files, and private target information are not published here.
+- Publish writeups only after event rules allow it.
+- Keep challenge binaries, dumps, archives, and local tooling outputs out of Git.
+- Redact flags, credentials, private keys, VPN files, and private target data.

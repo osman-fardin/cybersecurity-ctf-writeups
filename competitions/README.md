@@ -1,5 +1,5 @@
 # Competitions
 
-Competition writeups are grouped by year and event.
+Competition writeups are grouped by year, event, category, and challenge.
 
-Do not publish writeups, flags, or challenge files while a competition is still running unless the rules explicitly allow it.
+Only publish material after the event rules allow it. Keep large challenge files and local artifacts out of Git.
